@@ -61,4 +61,5 @@ AppSettings.config
 ConnectionStrings.config
 
 # Project media libraries (recommend shared file storage)
-# e.g. CMS/{SiteCodeName}
+# Replace {SiteCodeName} with your site's code name and uncomment (e.g., CMS/MySite)
+# CMS/{SiteCodeName}
