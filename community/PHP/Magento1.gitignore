@@ -1,6 +1,6 @@
 # gitignore template for Magento v1 projects
 #
-# It is recommended that you use `Magento.gitignore` as this is the latest version
+# For Magento 2 projects, use `community/PHP/Magento2.gitignore` as the newer version
 
 /PATCH_*.sh
 
