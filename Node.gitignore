@@ -1,4 +1,5 @@
 # Logs
+# Note: npm-debug.log* and yarn-debug.log* match across subdirectories.
 logs
 *.log
 npm-debug.log*
