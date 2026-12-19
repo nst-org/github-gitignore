@@ -18,7 +18,7 @@
 .aider.input.history
 .aider.chat.history.md
 .aider.llm.history
-.aider.tags.cache.v*
+.aider.tags.cache.v[0-9]*
 # .aiderignore
 
 # Claude Code
