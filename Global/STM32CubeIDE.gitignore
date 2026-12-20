@@ -37,6 +37,7 @@ Release/
 *.d
 *.a
 *.su
+*.cyclo
 *.crl
 
 #TouchGFX files (in case your project has touchGFX)
